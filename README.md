@@ -1,16 +1,21 @@
-## Hi there 👋
+```
+                          __     
+ _      _____  ____  ____/ /_  __
+| | /| / / _ \/ __ \/ __  / / / /
+| |/ |/ /  __/ / / / /_/ / /_/ / 
+|__/|__/\___/_/ /_/\__,_/\__, /  
+                        /____/   
+```
 
-<!--
-**wendyrizo/wendyrizo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Wendy 👋
 
-Here are some ideas to get you started:
+**Computer Engineer | Low-Level & Systems Programming**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I try to understand things; not just how they work, but why they work.
+
+I'm a Computer Engineer interested in understanding software at a deeper level, particularly how systems work under the hood. I primarily work with C, building tools, exploring low-level concepts, and experimenting with ideas that challenge me to understand programming beyond the surface.
+
+## </> Languages & Technologies
+
+- C, C++, Python
+- Linux
